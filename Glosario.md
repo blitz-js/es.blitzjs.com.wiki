@@ -16,6 +16,7 @@ Si tu palabra no está, agrégala. Ante la duda, pregunta :D.
 | authentication         | autenticación              |                               |
 | authorization          | autorización               |                               |
 | backend                | _backend_                  |                               |
+| buildtime              | (tiempo de) compilación    | _buildtime_                   |
 | client                 | cliente                    | _client_                      |
 | client-side            | lado del cliente           | _client-side_                 |
 | Code of Conduct        | Código de Conducta         |                               |
@@ -59,6 +60,7 @@ Si tu palabra no está, agrégala. Ante la duda, pregunta :D.
 | release cycle          | _release cycle_            |                               |
 | reset                  | reset (resetear es válido) |                               |
 | routing / router       | _routing_ / _router_       |                               |
+| runtime                | (tiempo de) ejecución      | _runtime_                     |
 | scalable               | escalable                  |                               |
 | scale                  | escalar                    |                               |
 | server                 | servidor                   |                               |
