@@ -1,2 +1,0 @@
-- [Guía Magnífica Para Traducir Elegantemente](Guía-Magnífica-Para-Traducir-Elegantemente)
-- [Glosario](Glosario)
