@@ -1,7 +1,2 @@
-
-
-## Traducción / revisión
-
-* [Pautas de traducción](https://github.com/blitz-js/es.blitzjs.com/wiki/Pautas-traducci%C3%B3n)
-
-
+- [Guía Magnífica Para Traducir Elegantemente](translation/guia_magnifica.md)
+- [Glosario](translation/glosario.md)
