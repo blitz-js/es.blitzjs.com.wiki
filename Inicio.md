@@ -1,2 +1,2 @@
-- [Guía Magnífica Para Traducir Elegantemente](translation/guia_magnifica.md)
-- [Glosario](translation/glosario.md)
+- [Guía Magnífica Para Traducir Elegantemente](Guía-Magnífica-Para-Traducir-Elegantemente)
+- [Glosario](Glosario)
