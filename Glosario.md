@@ -20,6 +20,7 @@ Si tu palabra no está, agrégala. Ante la duda, pregunta :D.
 | client                 | cliente                    | _client_                      |
 | client-side            | lado del cliente           | _client-side_                 |
 | Code of Conduct        | Código de Conducta         |                               |
+| code scaffolding       | _code scaffolding_         |                               |
 | codebase               | _codebase_                 |                               |
 | command                | commando                   |                               |
 | community              | comunidad                  |                               |
