@@ -42,6 +42,28 @@ Los Heading IDs (o los ID de los títulos) deben estar en todos lo títulos de n
 ## Primeros Pasos {#primeros-pasos}
 ```
 
+## Títulos
+
+Hay algunos títulos o heading titles que contienen texto en **formato "camel case"**, éstos deben mantener este formato también en la traducción.
+
+Por ejemplo:
+
+```md
+## Getting Started {#getting-started}
+```
+
+✅ Correcto:
+
+```md
+## Primeros Pasos {#getting-started}
+```
+
+❌ Incorrecto:
+
+```md
+## Primeros pasos {#getting-started}
+```
+
 ## Texto en el código
 
 Todos los bloques de código deben permanecer en inglés, excepto por los comentarios. Algunos textos pueden ser traducidos, ¡pero ten cuidado de que ese texto no rompa el código!
